@@ -1,7 +1,9 @@
 # ABYSS AUDIO: сайт
 
 ## Структура
-- index.html: каталог плагінів
+- index.html: головна
+- plugins.html: каталог плагінів
+- install.html, faq.html: встановлення та часті запитання
 - plugin.html: сторінка плагіна (?id=...)
 - news.html, support.html, about.html, license.html, privacy.html
 - data/plugins.json: список плагінів (поле category створює фільтри)

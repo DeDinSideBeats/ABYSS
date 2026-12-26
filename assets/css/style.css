@@ -58,3 +58,4 @@ footer{border-top:3px double var(--line)}
 .card,.news article,.steps li,details{border-top:3px solid var(--line)}
 .card:hover{border-color:var(--accent);box-shadow:0 8px 30px #3a1406}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+main{min-height:55vh}

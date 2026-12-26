@@ -18,15 +18,16 @@ if (list || box) load('data/plugins.json').then((plugins) => {
   if (list) {
     const bar = document.getElementById('filters');
     const show = (cat) => {
-      list.replaceChildren(...plugins.filter((p) => cat === 'Усі' || p.category === cat).map((p) => {
+      const found = plugins.filter((p) => cat === 'Усі' || p.category === cat);
+      list.replaceChildren(...found.slice(0, Number(list.dataset.limit) || found.length).map((p) => {
         const a = el('a', '', 'card');
         a.href = 'plugin.html?id=' + encodeURIComponent(p.id);
         a.append(image(p), el('small', p.category), el('h3', p.name), el('p', p.short), el('span', 'Безкоштовно', 'tag'));
         return a;
       }));
-      for (const b of bar.children) b.setAttribute('aria-pressed', b.textContent === cat);
+      for (const b of bar ? bar.children : []) b.setAttribute('aria-pressed', b.textContent === cat);
     };
-    for (const cat of ['Усі', ...new Set(plugins.map((p) => p.category))]) {
+    for (const cat of bar ? ['Усі', ...new Set(plugins.map((p) => p.category))] : []) {
       const b = el('button', cat);
       b.onclick = () => show(cat);
       bar.append(b);
