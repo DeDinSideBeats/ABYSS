@@ -1,4 +1,4 @@
-:root{--bg:#05080d;--panel:#0b121d;--line:#152439;--text:#dbe7f3;--dim:#8ba0b8;--accent:#4fd1e0}
+:root{--bg:#0a0908;--panel:#13100e;--line:#33291f;--text:#d9d0bf;--dim:#9b9081;--accent:#e0602b;--head:"Rubik Dirt",Impact,"Arial Black",sans-serif;--ui:Oswald,"Arial Narrow",sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
@@ -6,7 +6,7 @@ a{color:var(--accent);text-decoration:none}
 .wrap{max-width:1080px;margin:0 auto;padding-left:20px;padding-right:20px}
 header{border-bottom:1px solid var(--line)}
 .bar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
-.logo{display:block;height:30px;max-width:100%}
+.logo{display:block;height:36px;max-width:100%}
 nav{display:flex;flex-wrap:wrap;gap:20px}
 nav a{color:var(--text)}
 nav a:hover,nav a[aria-current]{color:var(--accent)}
@@ -14,10 +14,10 @@ h1{font-size:clamp(32px,6vw,60px);line-height:1.1;margin:.2em 0 .4em;text-transf
 h2{font-size:26px;margin:0 0 20px}
 h3{margin:4px 0}
 section.wrap{padding-top:56px}
-.hero{background:radial-gradient(ellipse at 75% 30%,#10405a 0,#071827 35%,var(--bg) 70%);border-bottom:1px solid var(--line)}
+.hero{background:radial-gradient(circle at 77% 45%,#5a1f0b 0,#24100a 28%,var(--bg) 62%);border-bottom:1px solid var(--line)}
 .split{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
 .hero .split{padding-top:80px;padding-bottom:80px}
-.hero-mark{width:100%;max-width:280px;justify-self:center;filter:drop-shadow(0 0 30px #1b7f99)}
+.hero-mark{width:100%;max-width:280px;justify-self:center;filter:drop-shadow(0 0 34px #8a3010)}
 .eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.2em;font-size:13px;margin:0}
 .lead{font-size:19px;color:var(--dim)}
 .btn{display:inline-block;margin:6px 6px 0 0;background:var(--accent);color:var(--bg);font-weight:700;padding:12px 22px;border-radius:8px;border:1px solid var(--accent)}
@@ -31,7 +31,7 @@ section.wrap{padding-top:56px}
 .card{display:block;color:var(--text);transition:.2s}
 .card:hover{border-color:var(--accent);transform:translateY(-3px)}
 .card p,.news p,.steps span,small{color:var(--dim)}
-.shot{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:linear-gradient(#10283a,#05080d)}
+.shot{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:linear-gradient(#2a150c,#0a0908)}
 .empty{object-fit:contain;padding:36px}
 .tag{font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:2px 8px}
 .steps{list-style:none;padding:0;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
@@ -47,3 +47,14 @@ footer{border-top:1px solid var(--line);margin-top:72px;padding:36px 0 12px;colo
 .cols h3{color:var(--text);font-size:15px}
 .small{font-size:13px;padding-top:24px}
 @media(max-width:720px){.split{grid-template-columns:1fr}.hero .split{padding-top:48px;padding-bottom:48px}.hero-mark{display:none}.cols{grid-template-columns:1fr}}
+
+/* doom */
+h1,h2{font-family:var(--head);font-weight:400;text-transform:uppercase;letter-spacing:.04em}
+h2{font-size:32px}
+h3,nav a,.btn,.eyebrow,.filters button,.tag{font-family:var(--ui);text-transform:uppercase;letter-spacing:.08em}
+header{border-bottom:3px double var(--line)}
+footer{border-top:3px double var(--line)}
+.btn,.card,.news article,.steps li,details,.shot,.filters button,.tag{border-radius:0}
+.card,.news article,.steps li,details{border-top:3px solid var(--line)}
+.card:hover{border-color:var(--accent);box-shadow:0 8px 30px #3a1406}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
