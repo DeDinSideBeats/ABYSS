@@ -5,9 +5,14 @@
     "short": "Замініть на короткий опис.",
     "description": "Замініть на повний опис.",
     "version": "1.0.0",
-    "formats": ["VST3"],
-    "systems": ["Windows"],
+    "formats": [
+      "VST3"
+    ],
+    "systems": [
+      "Windows"
+    ],
     "image": "",
-    "download": ""
+    "download": "",
+    "category": "Ефекти"
   }
 ]

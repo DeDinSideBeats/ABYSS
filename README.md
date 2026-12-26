@@ -3,8 +3,9 @@
 ## Структура
 - index.html: каталог плагінів
 - plugin.html: сторінка плагіна (?id=...)
-- support.html, about.html, license.html, privacy.html
-- data/plugins.json: список плагінів
+- news.html, support.html, about.html, license.html, privacy.html
+- data/plugins.json: список плагінів (поле category створює фільтри)
+- data/news.json: новини
 - assets/: стилі, скрипт, зображення
 
 ## Локальний запуск
