@@ -18,3 +18,10 @@
 1. Скриншот покласти в assets/img/.
 2. Додати блок у data/plugins.json (id латиницею, унікальний).
 3. git add . && git commit -m "Add plugin" && git push
+
+## Реєстрація (Firebase)
+1. Створіть проєкт на console.firebase.google.com і додайте веб-застосунок.
+2. Authentication → Sign-in method → увімкніть Email/Password.
+3. Authentication → Settings → Authorized domains → додайте dedinsidebeats.github.io.
+4. Створіть Firestore Database у production mode і вставте правила з firestore.rules.
+5. Вставте config у assets/js/firebase-config.js.

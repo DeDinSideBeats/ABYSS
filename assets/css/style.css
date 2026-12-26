@@ -59,3 +59,14 @@ footer{border-top:3px double var(--line)}
 .card:hover{border-color:var(--accent);box-shadow:0 8px 30px #3a1406}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 main{min-height:55vh}
+.auth{max-width:460px}
+.auth h1{font-size:clamp(28px,8vw,44px);overflow-wrap:anywhere}
+.auth label{display:block;margin-bottom:14px}
+.auth input:not([type=checkbox]){display:block;width:100%;padding:11px;margin-top:4px;background:var(--panel);border:1px solid var(--line);color:var(--text);font:inherit}
+.auth label.check{display:flex;gap:10px;align-items:flex-start}
+.auth label.check input{margin-top:6px}
+button.btn{font-size:15px;cursor:pointer}
+button.btn:disabled{opacity:.45;cursor:default}
+.auth details{margin-top:28px}
+.msg{color:var(--accent);min-height:1.6em}
+[hidden]{display:none!important}

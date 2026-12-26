@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кабінет · ABYSS AUDIO</title>
+<meta name="description" content="ABYSS AUDIO: безкоштовні VST-плагіни для гітари, синтезаторів і зведення.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Rubik+Dirt&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a href="index.html"><img class="logo" src="assets/img/logo.svg" alt="ABYSS AUDIO"></a>
+<nav><a href="plugins.html">Плагіни</a><a href="install.html">Встановлення</a><a href="news.html">Новини</a><a href="faq.html">FAQ</a><a href="support.html">Контакти</a><a href="about.html">Про нас</a><a href="account.html" aria-current="page">Кабінет</a></nav>
+</div></header>
+<main>
+<section class="wrap auth" data-page="account"><h1>Кабінет</h1>
+<p id="msg" class="msg" role="status"></p>
+<div id="panel" hidden>
+<p>Ви увійшли як <b id="who"></b></p>
+<div id="verify" hidden><p>Email ще не підтверджено.</p><button class="btn ghost" id="resend">Надіслати лист ще раз</button></div>
+<form id="form"><label>Ім'я<input name="name" maxlength="60"></label>
+<label class="check"><input name="newsletter" type="checkbox"><span>Листи про нові плагіни</span></label>
+<button class="btn">Зберегти</button></form>
+<p><a href="plugins.html">Перейти до плагінів →</a></p>
+<button class="btn ghost" id="logout">Вийти</button>
+<details><summary>Видалити акаунт</summary><form id="remove"><label>Пароль для підтвердження<input name="password" type="password" autocomplete="current-password" required></label><button class="btn ghost">Видалити назавжди</button></form></details></div>
+<noscript><p>Для кабінету потрібно увімкнути JavaScript.</p></noscript>
+</section>
+</main>
+<footer><div class="wrap cols">
+<div><img class="logo" src="assets/img/logo.svg" alt="ABYSS AUDIO"><p>Звук із глибини.</p></div>
+<div><h3>Продукти</h3><a href="plugins.html">Плагіни</a><a href="news.html">Новини</a></div>
+<div><h3>Допомога</h3><a href="install.html">Встановлення</a><a href="faq.html">Часті запитання</a><a href="support.html">Контакти</a></div>
+<div><h3>Правова інформація</h3><a href="license.html">Ліцензія</a><a href="privacy.html">Конфіденційність</a></div>
+</div><p class="wrap small">© 2026 ABYSS AUDIO. VST є торговою маркою Steinberg Media Technologies GmbH.</p></footer>
+
+<script type="module" src="assets/js/account.js"></script>
+</body>
+</html>
